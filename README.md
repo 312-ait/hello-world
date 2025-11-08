@@ -1,2 +1,2 @@
 # hello-world
-NO
+print("Hello,world");
